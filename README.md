@@ -21,4 +21,3 @@ cargo test
 ```
 
 ##scan
-₹
